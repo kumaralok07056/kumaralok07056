@@ -1,16 +1,41 @@
-## Hi there 👋
 
-<!--
-**kumaralok07056/kumaralok07056** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there 👋, I'm Alok Kumar
 
-Here are some ideas to get you started:
+### 💻 Aspiring Software Developer | CSE
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub Profile!
+
+I'm a Computer Science and Engineering student passionate about software development and web technologies.
+
+## 👨‍💻 About Me
+
+- 🎓 Diploma in Computer Science (2026)
+- 🎓 Pursuing B.Tech in Computer Science & Engineering
+- 💡 Interested in Web Development and Software Development
+- 🌱 Currently learning JavaScript and .NET
+- 📍 Barabanki, Uttar Pradesh, India
+
+## 🛠️ Technical Skills
+
+- HTML
+- CSS
+- Bootstrap
+- JavaScript
+- C#
+- SQL / MySQL
+- Basic C Programming
+
+## 🚀 My Projects
+
+- Calculator
+- Captcha Generator
+- Student Record Search
+- Dynamic Dropdown System
+
+## 🎯 Career Objective
+
+To become a skilled software developer and contribute to real-world IT projects while continuously improving my technical skills.
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/kumaralok07056
